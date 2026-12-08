@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetmetal-bid-ab"
+version = "0.1.0"
+description = "Sheetmetal laser-bending subcontracting quote A/B mutex routing and first-article tolerance breaker engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

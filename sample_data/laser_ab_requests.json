@@ -1,0 +1,108 @@
+{
+  "request_time_utc": "2026-06-15T09:30:00Z",
+  "requests": [
+    {
+      "rfq_id": "RFQ-2026-1001",
+      "buyer_id": "BUYER-NS-041",
+      "material": "SUS304",
+      "thickness_mm": 2.0,
+      "it_grade": "IT8",
+      "lead_days": 5,
+      "bend_count": 6,
+      "sheet_area_m2": 1.45
+    },
+    {
+      "rfq_id": "RFQ-2026-1002",
+      "buyer_id": "BUYER-NS-042",
+      "material": "AL5052",
+      "thickness_mm": 3.0,
+      "it_grade": 9,
+      "lead_days": 7,
+      "bend_count": 4,
+      "sheet_area_m2": 0.92
+    },
+    {
+      "rfq_id": "RFQ-2026-1003",
+      "buyer_id": "BUYER-NS-043",
+      "material": "Q235",
+      "thickness_mm": 12.0,
+      "it_grade": "IT11",
+      "lead_days": 10,
+      "bend_count": 3,
+      "sheet_area_m2": 2.8
+    },
+    {
+      "rfq_id": "RFQ-2026-1004",
+      "buyer_id": "BUYER-NS-044",
+      "material": "SUS304",
+      "thickness_mm": 1.5,
+      "it_grade": "IT7",
+      "lead_days": 4,
+      "bend_count": 8,
+      "sheet_area_m2": 0.78
+    },
+    {
+      "rfq_id": "RFQ-2026-1005",
+      "buyer_id": "BUYER-NS-045",
+      "material": "AL5052",
+      "thickness_mm": 5.0,
+      "it_grade": "IT10",
+      "lead_days": 12,
+      "bend_count": 5,
+      "sheet_area_m2": 1.65
+    },
+    {
+      "rfq_id": "RFQ-2026-1006",
+      "buyer_id": "BUYER-NS-046",
+      "material": "Q235",
+      "thickness_mm": 4.0,
+      "it_grade": "IT12",
+      "lead_days": 8,
+      "bend_count": 2,
+      "sheet_area_m2": 2.1
+    },
+    {
+      "rfq_id": "RFQ-2026-1007",
+      "buyer_id": "BUYER-NS-047",
+      "material": "SUS304",
+      "thickness_mm": 6.0,
+      "it_grade": "IT9",
+      "lead_days": 9,
+      "bend_count": 7,
+      "sheet_area_m2": 1.2
+    },
+    {
+      "rfq_id": "RFQ-2026-1008",
+      "buyer_id": "BUYER-NS-048",
+      "material": "AL5052",
+      "thickness_mm": 2.5,
+      "it_grade": "IT8",
+      "lead_days": 6,
+      "bend_count": 9,
+      "sheet_area_m2": 0.66
+    }
+  ],
+  "bucket_observations": {
+    "control_quote": {
+      "sample_count": 120,
+      "adopted_count": 48,
+      "first_article_defect_rates": [0.012, 0.015, 0.011, 0.018, 0.014, 0.013],
+      "delivery_breach_count": 2,
+      "risk_logits": [4.2, -1.4, -2.1]
+    },
+    "treat_nest_opt": {
+      "sample_count": 72,
+      "adopted_count": 39,
+      "first_article_defect_rates": [0.014, 0.016, 0.012, 0.015, 0.017, 0.013],
+      "delivery_breach_count": 1,
+      "risk_logits": [3.8, -1.1, -1.9]
+    },
+    "treat_speed_tier": {
+      "sample_count": 48,
+      "adopted_count": 25,
+      "first_article_defect_rates": [0.019, 0.021, 0.018, 0.02, 0.017, 0.022],
+      "delivery_breach_count": 1,
+      "risk_logits": [3.5, -0.9, -1.7]
+    }
+  }
+}

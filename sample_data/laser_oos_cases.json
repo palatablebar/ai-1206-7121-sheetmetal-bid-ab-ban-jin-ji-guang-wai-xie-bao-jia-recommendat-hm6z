@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "case_id": "OOS-001",
+      "rfq": {
+        "rfq_id": "RFQ-OOS-901",
+        "buyer_id": "BUYER-EXT-01",
+        "material": "TI6AL4V",
+        "thickness_mm": 2.0,
+        "it_grade": "IT8",
+        "lead_days": 5
+      },
+      "risk_logits": [0.2, 0.1, -0.1],
+      "expected_ood": true,
+      "expected_reason": "UNSUPPORTED_MATERIAL"
+    },
+    {
+      "case_id": "OOS-002",
+      "rfq": {
+        "rfq_id": "RFQ-OOS-902",
+        "buyer_id": "BUYER-EXT-02",
+        "material": "SUS304",
+        "thickness_mm": 48.0,
+        "it_grade": "IT8",
+        "lead_days": 5
+      },
+      "risk_logits": [0.15, 0.05, -0.05],
+      "expected_ood": true,
+      "expected_reason": "THICKNESS_OUT_OF_ENVELOPE"
+    },
+    {
+      "case_id": "OOS-003",
+      "rfq": {
+        "rfq_id": "RFQ-OOS-903",
+        "buyer_id": "BUYER-EXT-03",
+        "material": "AL5052",
+        "thickness_mm": 3.0,
+        "it_grade": "IT10",
+        "lead_days": 7
+      },
+      "risk_logits": [0.1, 0.05, -0.05],
+      "expected_ood": true,
+      "expected_reason": "FREE_ENERGY_OOD"
+    },
+    {
+      "case_id": "IN-004",
+      "rfq": {
+        "rfq_id": "RFQ-IN-104",
+        "buyer_id": "BUYER-NS-104",
+        "material": "SUS304",
+        "thickness_mm": 2.5,
+        "it_grade": "IT8",
+        "lead_days": 6
+      },
+      "risk_logits": [4.4, -1.5, -2.0],
+      "expected_ood": false,
+      "expected_reason": "IN_DISTRIBUTION"
+    }
+  ]
+}

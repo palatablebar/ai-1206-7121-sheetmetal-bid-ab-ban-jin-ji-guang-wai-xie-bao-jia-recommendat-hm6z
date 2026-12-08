@@ -1,0 +1,63 @@
+{
+  "scenario_name": "first_article_defect_spike_and_srm_drift",
+  "experiment_id": "exp_bend_quote_v3",
+  "expected_weights_bps": {
+    "control_quote": 5000,
+    "treat_nest_opt": 3000,
+    "treat_speed_tier": 2000
+  },
+  "observed_counts": {
+    "control_quote": 180,
+    "treat_nest_opt": 42,
+    "treat_speed_tier": 18
+  },
+  "bucket_metrics": {
+    "control_quote": {
+      "sample_count": 180,
+      "adopted_count": 72,
+      "first_article_defect_rates": [100000.012, 100000.015, 100000.011, 100000.014],
+      "offset_baseline": 100000.0,
+      "delivery_breach_count": 3,
+      "risk_logits": [4.1, -1.2, -2.0]
+    },
+    "treat_nest_opt": {
+      "sample_count": 42,
+      "adopted_count": 19,
+      "first_article_defect_rates": [0.068, 0.075, 0.082, 0.091, 0.077],
+      "delivery_breach_count": 4,
+      "risk_logits": [-420.0, 480.0, 500.0]
+    },
+    "treat_speed_tier": {
+      "sample_count": 0,
+      "adopted_count": 0,
+      "first_article_defect_rates": [],
+      "delivery_breach_count": 0,
+      "risk_logits": [0.1, 0.05, -0.05]
+    },
+    "treat_zero_defect_pilot": {
+      "sample_count": 16,
+      "adopted_count": 0,
+      "first_article_defect_rates": [0.0, 0.0, 0.0, 0.0],
+      "delivery_breach_count": 0,
+      "risk_logits": [3.9, -1.6, -2.2]
+    }
+  },
+  "overlapping_window_probe": [
+    {
+      "rule_id": "rule_alpha_window",
+      "domain_id": "laser_pricing_core",
+      "experiment_id": "exp_bend_quote_v3",
+      "priority": 90,
+      "start_utc": "2026-06-01T00:00:00Z",
+      "end_utc": "2026-06-20T00:00:00Z"
+    },
+    {
+      "rule_id": "rule_beta_overlap",
+      "domain_id": "laser_pricing_core",
+      "experiment_id": "exp_laser_rush_v2",
+      "priority": 95,
+      "start_utc": "2026-06-15T00:00:00Z",
+      "end_utc": "2026-07-01T00:00:00Z"
+    }
+  ]
+}

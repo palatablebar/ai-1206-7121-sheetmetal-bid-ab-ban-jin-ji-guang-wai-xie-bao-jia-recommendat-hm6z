@@ -1,0 +1,87 @@
+{
+  "seed_version": 1,
+  "domains": [
+    {
+      "domain_id": "laser_pricing_core",
+      "description": "Primary subcontracting laser-bending quote pricing and nesting optimization domain",
+      "layer_salt": "laser_core_2026_v3",
+      "total_bps": 10000,
+      "rules": [
+        {
+          "rule_id": "rule_precision_sus_rush",
+          "experiment_id": "exp_bend_quote_v3",
+          "priority": 120,
+          "materials": ["SUS304"],
+          "min_thickness_mm": 0.5,
+          "max_thickness_mm": 8.0,
+          "max_it_grade": 9,
+          "max_lead_days": 10,
+          "start_utc": "2026-01-01T00:00:00Z",
+          "end_utc": "2027-01-01T00:00:00Z",
+          "weights": {
+            "control_quote": 0.5,
+            "treat_nest_opt": 0.3,
+            "treat_speed_tier": 0.2
+          }
+        },
+        {
+          "rule_id": "rule_general_sheetmetal",
+          "experiment_id": "exp_bend_quote_v3",
+          "priority": 80,
+          "materials": ["SUS304", "AL5052", "Q235"],
+          "min_thickness_mm": 0.5,
+          "max_thickness_mm": 25.0,
+          "max_it_grade": 13,
+          "max_lead_days": 60,
+          "start_utc": "2026-01-01T00:00:00Z",
+          "end_utc": "2027-01-01T00:00:00Z",
+          "weights": {
+            "control_quote": 0.5,
+            "treat_nest_opt": 0.3,
+            "treat_speed_tier": 0.2
+          }
+        },
+        {
+          "rule_id": "rule_heavy_q235_plate",
+          "experiment_id": "exp_laser_rush_v2",
+          "priority": 100,
+          "materials": ["Q235"],
+          "min_thickness_mm": 10.0,
+          "max_thickness_mm": 25.0,
+          "max_it_grade": 13,
+          "max_lead_days": 30,
+          "start_utc": "2026-01-01T00:00:00Z",
+          "end_utc": "2027-01-01T00:00:00Z",
+          "weights": {
+            "control_quote": 0.6,
+            "treat_heavy_kerf": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "domain_id": "surface_finish_layer",
+      "description": "Orthogonal deburring and passivation bundling layer",
+      "layer_salt": "surf_finish_2026_v1",
+      "total_bps": 10000,
+      "rules": [
+        {
+          "rule_id": "rule_deburr_default",
+          "experiment_id": "exp_deburr_bundle",
+          "priority": 60,
+          "materials": ["SUS304", "AL5052", "Q235"],
+          "min_thickness_mm": 0.5,
+          "max_thickness_mm": 25.0,
+          "max_it_grade": 13,
+          "max_lead_days": 60,
+          "start_utc": "2026-01-01T00:00:00Z",
+          "end_utc": "2027-01-01T00:00:00Z",
+          "weights": {
+            "control_std": 0.6,
+            "treat_auto_chamfer": 0.4
+          }
+        }
+      ]
+    }
+  ]
+}

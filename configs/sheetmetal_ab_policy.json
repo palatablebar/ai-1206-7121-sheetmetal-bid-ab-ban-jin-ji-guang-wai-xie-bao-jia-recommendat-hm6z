@@ -1,0 +1,27 @@
+{
+  "policy_id": "sheetmetal-ab-2026q4",
+  "version": 1,
+  "routing": {
+    "total_bps": 10000,
+    "default_fallback_bucket": "control_quote",
+    "allowed_materials": ["SUS304", "AL5052", "Q235"],
+    "thickness_mm_range": [0.5, 25.0],
+    "it_grade_range": [7, 13],
+    "lead_days_range": [1, 60]
+  },
+  "guardrail": {
+    "max_first_article_defect_rate": 0.035,
+    "max_delivery_breach_rate": 0.05,
+    "srm_alpha": 0.001,
+    "min_srm_sample_size": 30,
+    "welford_eps": 1e-12,
+    "temperature": 1.5,
+    "free_energy_ood_threshold": -2.2,
+    "cooldown_seconds": 1800,
+    "half_open_probe_bps": 500
+  },
+  "uplift": {
+    "confidence_z": 1.959963984540054,
+    "min_bucket_samples_for_decision": 10
+  }
+}
